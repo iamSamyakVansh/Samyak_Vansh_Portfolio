@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Samyak Vansh | AI & Computer Vision Portfolio
 
-First, run the development server:
+Personal portfolio for **Samyak Vansh**, an Associate Research & Development Engineer and Machine Learning Engineer working across artificial intelligence, computer vision, robotics, and STEM education.
+
+The portfolio showcases Samyak's experience, technical skills, featured projects, certifications, contact links, and [2026 resume](public/Samyak_Vansh_Resume_2026.pdf).
+
+## Highlights
+
+- Machine learning, deep learning, computer vision, and generative AI
+- NVIDIA DGX-A100, TensorRT, Docker, and Kubeflow experience
+- Robotics, embedded AI, IoT systems, and STEM technology
+- 30+ Google Cloud Skill Boost badges and Diamond League recognition
+- Animated, responsive single-page portfolio experience
+
+## Featured Projects
+
+### Fashion Product Intelligence System
+
+TensorFlow and CNN-based fashion product classification using the Myntra Fashion Dataset, OpenCV, and Streamlit.
+
+- 93.4% validation accuracy
+- 14,111 training images
+- 7 fashion categories
+- [View the repository](https://github.com/iamSamyakVansh/Fashion-Product-Intelligence-System)
+
+### Face Clustering System
+
+Face clustering with InsightFace, ArcFace embeddings, DBSCAN, OpenCV, and ONNX Runtime.
+
+- Face detection and deep-learning embeddings
+- Automated clustering with DBSCAN
+- Streamlit-based cluster analytics
+- [View the repository](https://github.com/iamSamyakVansh/Face-Clustering-System)
+
+## Tech Stack
+
+- **Framework:** Next.js 16, React 19, TypeScript
+- **Styling:** Tailwind CSS 4 and custom CSS
+- **Animation:** Framer Motion
+- **Icons:** React Icons
+- **AI and ML:** TensorFlow, PyTorch, Scikit-learn, OpenCV, InsightFace, ArcFace, Hugging Face, LlamaIndex, RAG, Milvus
+- **Deployment and applications:** Docker, Kubeflow, TensorRT, ONNX Runtime, Streamlit, Django
+
+## Run Locally
+
+### Requirements
+
+- Node.js 20 or newer
+- npm
+
+### Setup
 
 ```bash
+git clone https://github.com/iamSamyakVansh/Samyak_Vansh_Portfolio.git
+cd Samyak_Vansh_Portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | Run ESLint |
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/
+├── components/       # Portfolio sections and animated UI components
+├── globals.css       # Global styles, layout, animations, and theme
+├── layout.tsx        # Root layout and metadata
+└── page.tsx          # Single-page portfolio composition
+public/
+└── Samyak_Vansh_Resume_2026.pdf
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Email: [iamsamyakvansh@gmail.com](mailto:iamsamyakvansh@gmail.com)
+- LinkedIn: [Samyak Vansh](https://www.linkedin.com/in/samyak-vansh-11aa83250/)
+- GitHub: [iamSamyakVansh](https://github.com/iamSamyakVansh)
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This standard Next.js application can be deployed to [Vercel](https://vercel.com) or any platform that supports Node.js applications.
